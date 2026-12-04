@@ -30,6 +30,7 @@ My recent work focuses on the following research topics：
 
 
 # News
+ - Dec 04, 2026 🎉 Our work PROTOECHO is accepted by USENIX Security 27! 
  - May 26, 2026 🎉 Our work SpecNet-Agent is accepted by IWQoS NetGenAI 2026!
  - May 14, 2026 🎉 Our work TED is accepted by USENIX Security 26!
  - Dec 08, 2025 🎉 Our work is accepted by INFOCOM 26!
