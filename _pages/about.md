@@ -26,7 +26,7 @@ My recent work focuses on the following research topics：
 - 2021.09-2025.06	B.E, [School of Cyber Engineering](https://ce.xidian.edu.cn/), **[Xidian University](https://www.xidian.edu.cn/).**
 - 2023.06-2023.08	Research Intern, Network Security Group, NSFOCUS Technologies Group Co., Ltd, Xi'an R & D Center.
 - 2025.09-2030.06	Ph.D, [Institute for Network Sciences and Cyberspace(INSC)](https://www.insc.tsinghua.edu.cn/), **[Tsinghua University](https://www.tsinghua.edu.cn/)**.
-- 2026.06-2026.08	Research Intern, Security and Risk Management, Ant Group, Beijing.
+- 2026.06-2027.01	Research Intern, Security and Risk Management(CRO), Ant Group, Beijing.
 
 
 # News
@@ -44,6 +44,10 @@ My recent work focuses on the following research topics：
 **Computers & Security**, 2024: 103788.
 
 ## **Conferences**: 
+
+**[USENIX Security 27]** Xiuming Liu, **Le Gai**, Zhiyuan Chang, Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng.
+How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems.
+**USENIX Security 27**, Denver, USA, 11 – 13 August 2027.
 
 **[IWQoS 26]** **Le Gai**, Lin He, Chentian Wei, Zedong Jia, Daguo Cheng, Ying Liu. 
 SpecNet-Agent: Network-Aware Speculation Control for QoS in Agentic Generative AI Services. 
