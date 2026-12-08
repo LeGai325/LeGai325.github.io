@@ -30,6 +30,7 @@ My recent work focuses on the following research topics：
 
 
 # News
+ - Dec 08, 2026 🎉 Our work PROTOECHO is accepted by INFOCOM 27! 
  - Dec 04, 2026 🎉 Our work PROTOECHO is accepted by USENIX Security 27! 
  - May 26, 2026 🎉 Our work SpecNet-Agent is accepted by IWQoS NetGenAI 2026!
  - May 14, 2026 🎉 Our work TED is accepted by USENIX Security 26!
@@ -44,6 +45,14 @@ My recent work focuses on the following research topics：
 **Computers & Security**, 2024: 103788.
 
 ## **Conferences**: 
+
+[INFOCOM 27] Zedong Jia, Lin He, **Le Gai**, Daguo Cheng, Chentian Wei, Kun Guo, Chenyi Liu, Shenglin Zhang, Ying Liu.
+How IPv6 Extension Headers Behave in the Wild: Filtering, Bypass Surfaces, and Device Fingerprints.
+IEEE INFOCOM 27, Honolulu, USA, 24 – 27 May 2027.
+
+[INFOCOM 27] Zedong Jia, Daguo Cheng, **Le Gai**, Chentian Wei, Jinlong E, Ying Liu, Lin He.
+Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery.
+IEEE INFOCOM 27, Honolulu, USA, 24 – 27 May 2027.
 
 **[USENIX Security 27]** Xiuming Liu, **Le Gai**, Zhiyuan Chang, Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng.
 How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems.
