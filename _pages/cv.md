@@ -86,20 +86,8 @@ Department rank: **2/326**
 3. **Le Gai**, Lin He, Chentian Wei, et al. **SpecNet-Agent: Network-Aware Speculation Control for QoS in Agentic Generative AI Services.** *IWQoS 2026, NetGenAI Workshop.* [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11661032/)
 
 4. Pengbin Feng, **Le Gai**, et al. **DawnGNN: Documentation Augmented Windows Malware Detection using Graph Neural Network.** *Computers & Security*, 2024. [DOI](https://doi.org/10.1016/j.cose.2024.103788)
-
-### Manuscripts Under Review
-
-1. **Le Gai**, Chenxi Zhao, Ying Liu, Zhongmou Liu, et al. **CANTER: Coordinated Admission and Network Transmission by Execution Role for Timely Web Agents.** Under review at *The Web Conference (WWW) 2027*.
-
-2. Xiuming Liu, **Le Gai**, Zhiyuan Chang, et al. **Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems.** Under review at *USENIX Security 2027*. [arXiv](https://arxiv.org/abs/2610.15529)
-
-3. Xuanfeng Yang, **Le Gai**, Jiaming Wang, Xuan Zhang. **Beyond Policy Discrepancy: Capability-Aware Multi-Teacher On-Policy Distillation.** Under review at *ICLR 2027*. [arXiv](https://arxiv.org/abs/2610.26950)
-
-4. Zhongmou Liu, **Le Gai**, et al. **Woodpecker: Provenance-Guided Local Repair for Compromised Multi-Agent LLM Workflows.** Under review at *DAC 2027*.
-
-5. **Le Gai**, Lin He, Jiaxing Guo, et al. **Peering into the Blind Spot: Measuring Source Address Validation with Internet Tunnels.** Under review at *IEEE Transactions on Networking*.
-
-6. Daguo Cheng, **Le Gai**, Lin He, Ying Liu, et al. **Target-Aware Adaptive Scanning and Security Applications for Internet-Scale Open Port Discovery.** Under review at *IEEE INFOCOM 2027*.
+   
+5. Xiuming Liu, **Le Gai**, Zhiyuan Chang, et al. **Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems.** Under review at *USENIX Security 2027*. 
 
 ## Research Projects
 
